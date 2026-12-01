@@ -328,6 +328,7 @@ fieldset.rent { border: 0; padding: 0; margin-left: 0; margin-right: 0; }
 .graf .gm.aktiv .gm-felt, .graf .gm:focus-visible .gm-felt { fill: var(--raekke-hover); }
 .graf-tip { position: absolute; top: 0; z-index: 5; min-width: 170px; padding: 10px 12px; border-radius: 12px; background: var(--kort);
   box-shadow: var(--kort-skygge), 0 0 0 1px var(--lineal); font-size: var(--t-lille); pointer-events: none; display: grid; gap: 3px; }
+.graf-tip[hidden] { display: none; }
 .graf-tip div { display: flex; align-items: center; gap: 6px; } .graf-tip .tal { margin-left: auto; padding-left: 12px; }
 .graf-tip .plus { color: var(--groen); font-weight: 600; } .graf-tip .minus { color: var(--roed); font-weight: 600; }
 .pille.neutral { background: var(--bg); color: var(--tekst); }
